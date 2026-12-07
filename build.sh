@@ -2,7 +2,7 @@
 # Builds build/AgentAwake.app and dist/AgentAwake.zip. Needs Xcode Command Line Tools.
 set -euo pipefail
 cd "$(dirname "$0")"
-VERSION="${VERSION:-1.0.0}"
+VERSION="${VERSION:-1.0.1}"
 APP=build/AgentAwake.app
 rm -rf build dist && mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" dist
 

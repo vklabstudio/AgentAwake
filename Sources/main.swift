@@ -298,7 +298,7 @@ enum Developer {
     static let role = "UX designer & developer · into AI"
     static let bio = "I design and build simple tools that make working with AI feel effortless."
     static let email = ""
-    static let github = "https://github.com/yottamedia/AgentAwake"
+    static let github = "https://github.com/vklabstudio/AgentAwake"
 }
 
 struct AboutView: View {

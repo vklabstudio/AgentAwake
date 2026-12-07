@@ -81,7 +81,7 @@ AgentAwake is a thin, friendly layer over the built-in `pmset` tool. It never ru
 Needs the Xcode Command Line Tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/yottamedia/AgentAwake.git
+git clone https://github.com/vklabstudio/AgentAwake.git
 cd AgentAwake
 ./build.sh
 open build/AgentAwake.app
